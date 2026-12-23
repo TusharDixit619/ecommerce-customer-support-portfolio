@@ -89,6 +89,12 @@ A sample order-management tracker demonstrating how customer enquiries, order st
 
 *Note: All order IDs and customer references are fictional and included for demonstration purposes.*
 
+### Customer Support Performance Dashboard
+
+An Excel-based dashboard using fictional support ticket data to demonstrate customer service reporting, ticket status tracking, priority analysis, and resolution-time monitoring.
+
+[View / Download Customer Support Dashboard](./sample_customer_support_dashboard_completed.xlsx)
+
 ### Delayed Order Resolution Case Study
 
 An anonymised real-world example demonstrating order investigation, warehouse coordination, proactive follow-ups, and customer communication.
