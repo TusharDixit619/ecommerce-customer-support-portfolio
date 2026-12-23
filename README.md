@@ -71,6 +71,14 @@ I believe good customer support goes beyond responding quickly.
 
 It means understanding the issue, checking the available information, taking ownership of the next step, communicating clearly and following through.
 
+### Customer Communication Templates
+
+A collection of reusable customer-support responses covering delayed shipments, refund requests, replacement requests and escalations.
+
+**[View Customer Communication Templates](./customer_communication_templates.docx)**
+
+*Note: These are illustrative templates. Bracketed fields should be replaced with verified information before use.*
+
 ## Practical Portfolio Assets
 
 ### Order Tracking Spreadsheet
