@@ -1,2 +1,80 @@
-# ecommerce-customer-support-portfolio
-A practical portfolio showcasing e-commerce order management, customer communication, delivery issue resolution, refunds and support workflows.
+**E-commerce Customer Support & Order Management**
+
+A practical portfolio demonstrating customer support, order management, delivery issue investigation and customer communication.
+
+## Project Overview
+
+This portfolio showcases my professional experience supporting customers across e-commerce and customer service environments, including Amazon and LexisNexis.
+
+My work has involved helping customers with order-related enquiries, tracking shipments, investigating delivery delays, coordinating with internal warehouse teams, and assisting with cancellations, refunds and replacements.
+
+At Amazon, I handled more than 100 customer queries per day. At LexisNexis, I supported customers with product and order-related issues.
+
+## Core Areas of Experience
+
+### 1. Order Management & Tracking
+- Checking order details and available order status.
+- Helping customers understand shipment and delivery updates.
+- Investigating delayed or pending orders.
+- Communicating relevant updates clearly.
+
+### 2. Delivery Issue Resolution
+- Reviewing order information to understand the issue.
+- Coordinating with internal teams when an order required investigation.
+- Following up on pending issues.
+- Keeping customers informed throughout the process.
+
+### 3. Refunds, Returns & Replacements
+- Assisting customers with cancellation and refund enquiries.
+- Helping coordinate eligible replacements.
+- Explaining next steps in line with applicable policies.
+
+### 4. Customer Communication
+- Responding professionally to customer enquiries.
+- Setting clear expectations.
+- Maintaining ownership of open issues.
+- Escalating cases when additional support is required.
+
+## Case Study: Investigating a Delayed Order
+
+**Situation**
+
+A customer had ordered a legal book, but the order was still at the warehouse and had not been dispatched.
+
+**My approach**
+
+1. Checked the order details and available status information.
+2. Contacted the internal warehouse team to investigate the delay.
+3. Followed up with the team to check progress.
+4. Kept the customer informed while the issue was being investigated.
+5. Continued coordinating until the order progressed towards dispatch.
+
+**Outcome**
+
+The issue received active follow-up, the customer was kept informed, and the order progressed towards dispatch.
+
+## Tools & Platforms
+
+Tools used across my professional support experience:
+
+- Zendesk
+- Salesforce
+- Intercom
+- Notion
+- Slack
+
+I am comfortable learning new platforms and adapting to different support workflows.
+
+## My Approach to Customer Support
+
+I believe good customer support goes beyond responding quickly.
+
+It means understanding the issue, checking the available information, taking ownership of the next step, communicating clearly and following through.
+
+## About This Portfolio
+
+This is an experience-based portfolio built to demonstrate practical customer support and order management skills.
+
+The case study is anonymised and based on a genuine professional support scenario. No customer-identifying information or confidential company material is included.
+
+This portfolio does not claim hands-on Shopify administration or external supplier-management experience.
