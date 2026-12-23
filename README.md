@@ -89,6 +89,12 @@ A sample order-management tracker demonstrating how customer enquiries, order st
 
 *Note: All order IDs and customer references are fictional and included for demonstration purposes.*
 
+### Delayed Order Resolution Case Study
+
+An anonymised real-world example demonstrating order investigation, warehouse coordination, proactive follow-ups, and customer communication.
+
+[View Delayed Order Resolution Case Study](./delayed-order-resolution-case-study.md)
+
 ## About This Portfolio
 
 This is an experience-based portfolio built to demonstrate practical customer support and order management skills.
