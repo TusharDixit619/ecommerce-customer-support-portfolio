@@ -71,6 +71,16 @@ I believe good customer support goes beyond responding quickly.
 
 It means understanding the issue, checking the available information, taking ownership of the next step, communicating clearly and following through.
 
+## Practical Portfolio Assets
+
+### Order Tracking Spreadsheet
+
+A sample order-management tracker demonstrating how customer enquiries, order statuses, issue priorities, next actions and follow-ups can be organised.
+
+**[View / Download Sample Order Tracking Spreadsheet](./sample_ecommerce_order_tracker.xlsx)**
+
+*Note: All order IDs and customer references are fictional and included for demonstration purposes.*
+
 ## About This Portfolio
 
 This is an experience-based portfolio built to demonstrate practical customer support and order management skills.
