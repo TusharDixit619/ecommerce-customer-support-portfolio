@@ -96,3 +96,42 @@ This is an experience-based portfolio built to demonstrate practical customer su
 The case study is anonymised and based on a genuine professional support scenario. No customer-identifying information or confidential company material is included.
 
 This portfolio does not claim hands-on Shopify administration or external supplier-management experience.
+
+---
+
+## Customer Support Resolution Workflow
+
+This workflow demonstrates my approach to handling customer support cases, from the initial customer query to final resolution.
+
+### 1. Receive the Query
+- Understand the customer's concern.
+- Identify the order ID and issue category.
+- Acknowledge the customer and set expectations.
+
+### 2. Verify the Details
+- Review order information and current status.
+- Check previous communication and relevant records.
+- Identify missing information, if any.
+
+### 3. Prioritise the Issue
+- Assess urgency and customer impact.
+- Identify delivery delays, payment concerns, refund requests or other issues.
+- Determine the appropriate next action.
+
+### 4. Investigate and Coordinate
+- Review available information and investigate the issue.
+- Contact the relevant internal team when required.
+- Follow up until the issue progresses.
+
+### 5. Communicate with the Customer
+- Share clear and honest updates.
+- Explain the next steps.
+- Avoid making promises that cannot be confirmed.
+
+### 6. Confirm and Close
+- Verify that the issue has been addressed.
+- Confirm the outcome with the customer.
+- Document the resolution and close the case.
+
+### My Approach
+I focus on clear communication, ownership, timely follow-ups and practical solutions. Even when an issue requires support from another team, I make sure the customer is kept informed throughout the process.
